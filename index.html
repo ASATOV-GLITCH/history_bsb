@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSB-3: Tarixiy Siyosiy Jarayonlar Arvixi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@400;700;900&display=swap');
+
+        :root {
+            --vintage-paper: #f4e4bc;
+            --ink-black: #1a1a1a;
+            --sepia-dark: #433422;
+            --gold: #b3913e;
+        }
+
+        body {
+            font-family: 'Old Standard TT', serif;
+            background-color: #121212;
+            color: var(--sepia-dark);
+            overflow-x: hidden;
+        }
+
+        .paper-texture {
+            background: 
+                linear-gradient(rgba(244, 228, 188, 0.95), rgba(244, 228, 188, 0.95)),
+                url('https://www.transparenttextures.com/patterns/old-paper.png');
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        }
+
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .vintage-border {
+            border: 8px double var(--gold);
+            padding: 20px;
+            position: relative;
+        }
+
+        .vintage-border::before {
+            content: '⬥';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--vintage-paper);
+            padding: 0 10px;
+            color: var(--gold);
+            font-size: 24px;
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            margin: 40px 0;
+        }
+
+        .interactive-seal {
+            width: 100px;
+            height: 100px;
+            background: #8b0000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transform: rotate(-15deg);
+            font-weight: bold;
+            border: 2px dashed rgba(255,255,255,0.3);
+            cursor: help;
+        }
+
+        .card-hover:hover {
+            background-color: rgba(179, 145, 62, 0.1);
+            transition: 0.4s;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #1a1a1a; }
+        ::-webkit-scrollbar-thumb { background: var(--gold); }
+    </style>
+</head>
+<body class="p-4 md:p-10">
+
+    <!-- Header / Muqova -->
+    <header class="max-w-6xl mx-auto paper-texture p-8 md:p-16 mb-12 vintage-border text-center">
+        <div class="mb-6">
+            <span class="text-sm tracking-[0.3em] uppercase font-bold text-gray-600 italic">O'zbekiston va Jahon Tarixi (1918-1939)</span>
+        </div>
+        <h1 class="heading-font text-4xl md:text-7xl font-black mb-6 uppercase leading-tight border-b-2 border-black pb-6">
+            Jahon urushlari oralig'idagi <br>
+            <span class="text-red-900">Siyosiy Hayot Arvixi</span>
+        </h1>
+        <div class="flex flex-col md:flex-row justify-between items-center mt-10 gap-6">
+            <div class="text-left">
+                <p class="font-bold">Loyiha Ishi № BSB-3</p>
+                <p>O'quvchi: <span class="text-lg underline font-bold">Asatov Oybek</span></p>
+                <p>Sinf: 10-sinf</p>
+            </div>
+            <div class="interactive-seal">
+                ASATOV<br>OYBEK
+            </div>
+            <div class="text-right italic">
+                "Tarix — o'tmish xatolari <br> ustida qurilgan kelajakdir."
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu -->
+    <nav class="max-w-6xl mx-auto sticky top-4 z-50 mb-12">
+        <ul class="flex justify-center bg-black text-white p-3 space-x-4 md:space-x-10 font-bold text-sm uppercase tracking-widest rounded-lg shadow-2xl">
+            <li><a href="#world" class="hover:text-gold transition">Jahon</a></li>
+            <li><a href="#uzbekistan" class="hover:text-gold transition">O'zbekiston</a></li>
+            <li><a href="#comparison" class="hover:text-gold transition">Taqqoslash</a></li>
+            <li><a href="#report" class="hover:text-gold transition">Hisobot</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto space-y-16">
+        
+        <!-- Jahon Tarixi -->
+        <section id="world" class="paper-texture p-10 rounded-sm shadow-xl relative">
+            <h2 class="heading-font text-3xl font-black mb-8 border-l-8 border-gold pl-4 uppercase">I. Dunyo Siyosiy Manzarasi</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="font-bold text-xl mb-4 text-red-900"><i class="fa-solid fa-landmark mr-2"></i> Turkiyaning Yangilanishi</h3>
+                    <p class="leading-relaxed text-justify mb-4">
+                        1923-yilda Mustafo Kamol Otaturk boshchiligida Turkiya Respublikasining e'lon qilinishi nafaqat Sharq, balki butun dunyo uchun namuna bo'ldi. Xalifalikning bekor qilinishi diniy davlatdan dunyoviy demokratik davlatga o'tishning asosiy qadami edi. 
+                    </p>
+                    <ul class="list-disc list-inside space-y-1 text-sm font-bold">
+                        <li>Lotin alifbosiga o'tish</li>
+                        <li>Ayollarga saylov huquqi (1934)</li>
+                        <li>Sanoat va iqtisodiy mustaqillik</li>
+                    </ul>
+                </div>
+                <div class="bg-black/5 p-6 border-l-2 border-black italic">
+                    <h3 class="font-bold not-italic text-xl mb-4 text-gray-800"><i class="fa-solid fa-gun mr-2"></i> Yaponiya Militarizmi</h3>
+                    <p class="text-sm">
+                        G'arbdan farqli o'laroq, Yaponiya iqtisodiy inqirozdan "harbiy ekspansiya" orqali chiqishga urindi. 1931-yilda Manjuriyaning bosib olinishi Ikkinchi jahon urushi o'choqlaridan birini yaratdi. Militarizatsiya jamiyatning barcha qatlamlarini harbiy tartibga bo'ysundirdi.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <div class="bg-gold/10 p-8 rounded-lg">
+                <h3 class="font-bold text-xl mb-4"><i class="fa-solid fa-chart-line mr-2"></i> AQSH: Buyuk Depressiya va "Yangi Kurs"</h3>
+                <p class="text-justify">
+                    1929-yildagi "Qora payshanba" butun dunyo iqtisodiyotini qulatdi. Franklin Ruzveltning "Yangi Kurs"i (New Deal) davlat kapitalizmining ilk ko'rinishi bo'lib, ijtimoiy himoya tizimini yaratdi va AQSHni inqirozdan olib chiqdi.
+                </p>
+            </div>
+        </section>
+
+        <!-- O'zbekiston Tarixi -->
+        <section id="uzbekistan" class="paper-texture p-10 rounded-sm shadow-xl">
+            <h2 class="heading-font text-3xl font-black mb-8 border-l-8 border-red-900 pl-4 uppercase">II. Turkiston Milliy Davlatchiligi</h2>
+            
+            <div class="space-y-10">
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="w-full md:w-1/3 p-4 border-4 border-double border-sepia-dark text-center">
+                        <h4 class="font-bold uppercase tracking-tighter">Turkiston Muxtoriyati</h4>
+                        <p class="text-xs mt-2 italic">1917-yil 27-noyabr — 1918-yil fevral</p>
+                    </div>
+                    <div class="w-full md:w-2/3">
+                        <p class="text-justify font-medium">
+                            Qo'qonda e'lon qilingan Turkiston Muxtoriyati o'zbek xalqining zamonaviy parlamentarizm va mustaqillikka bo'lgan ilk qadami edi. Uning bolsheviklar tomonidan qonli bostirilishi "Istiqlolchilik harakati"ning (bosmachilik emas!) boshlanishiga turtki bo'ldi.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-6 bg-white/40 border border-gold card-hover">
+                        <h4 class="font-bold text-lg mb-3">Yosh Buxoroliklar va Xivaliklar</h4>
+                        <p class="text-sm">
+                            Jadidlar merosxo'rlari sifatida bu siyosiy kuchlar Buxoro amirligi va Xiva xonligini ag'darishda qatnashdilar. Ularning maqsadi milliy respublika qurish edi, biroq ular Sho'ro hukumati tomonidan aldandilar va keyinchalik qatag'on qilindilar.
+                        </p>
+                    </div>
+                    <div class="p-6 bg-white/40 border border-gold card-hover">
+                        <h4 class="font-bold text-lg mb-3">Milliy-hududiy chegaralanish (1924)</h4>
+                        <p class="text-sm">
+                            Bu jarayon "Bo'lib tashla, hukmronlik qil" siyosatining klassik namunasi bo'ldi. Bir butun Turkiston xalqlari sun'iy chegaralar bilan ajratildi. Shunga qaramay, O'zbekiston SSRning tashkil topishi kelajakdagi mustaqillik uchun hududiy asos bo'lib xizmat qildi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Taqqoslash (Deep Analysis) -->
+        <section id="comparison" class="paper-texture p-10 rounded-sm shadow-xl">
+            <h2 class="heading-font text-3xl font-bold mb-10 text-center uppercase underline decoration-double decoration-gold">Tarixiy Taqqoslash Metrikasi</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                <div class="p-6 border-2 border-gold">
+                    <h5 class="font-bold text-red-900 uppercase mb-2">Turkiya Yo'li</h5>
+                    <p class="text-xs italic">Muayyan shaxs (Otaturk) boshchiligidagi mustaqil, dunyoviy taraqqiyot.</p>
+                </div>
+                <div class="p-6 border-2 border-gold flex items-center justify-center font-black text-2xl">
+                    VS
+                </div>
+                <div class="p-6 border-2 border-gold">
+                    <h5 class="font-bold text-red-900 uppercase mb-2">Turkiston Yo'li</h5>
+                    <p class="text-xs italic">Mustamlaka sharoitidagi milliy ozodlik va jadidchilik harakati.</p>
+                </div>
+            </div>
+
+            <div class="mt-8 overflow-x-auto">
+                <table class="w-full border-2 border-black text-sm">
+                    <thead>
+                        <tr class="bg-black text-white">
+                            <th class="p-4 border border-gray-700">Mezon</th>
+                            <th class="p-4 border border-gray-700">Jahon (Turkiya/AQSH)</th>
+                            <th class="p-4 border border-gray-700">O'zbekiston (Turkiston)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-4 border border-black font-bold">Siyosiy erkinlik</td>
+                            <td class="p-4 border border-black">To'liq mustaqillik, suverenitetni tiklash.</td>
+                            <td class="p-4 border border-black">Sho'ro Rossiyasiga qaramlik, muxtoriyatning tugatilishi.</td>
+                        </tr>
+                        <tr class="bg-gold/5">
+                            <td class="p-4 border border-black font-bold">Islohotlar shakli</td>
+                            <td class="p-4 border border-black">Yuqoridan pastga (Otaturk/Ruzvelt islohotlari).</td>
+                            <td class="p-4 border border-black">Ziyolilar (Jadidlar) va xalq harakati.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4 border border-black font-bold">Oqibat</td>
+                            <td class="p-4 border border-black">Zamonaviy G'arb davlatchiligi modeli.</td>
+                            <td class="p-4 border border-black">Totalitar tuzum va milliy kadrlar qatag'oni.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Hisobot va Yakun -->
+        <section id="report" class="paper-texture p-10 rounded-sm shadow-xl vintage-border">
+            <div class="text-center max-w-2xl mx-auto">
+                <h2 class="heading-font text-3xl font-bold mb-6 italic">Xulosa va Takliflar</h2>
+                <p class="mb-8 leading-relaxed">
+                    Ikki jahon urushi oralig'idagi davr ko'rsatdiki, jahon siyosatida "Dunyoviylashuv" va "Militarizm" o'zaro kurashgan. O'zbekiston bu jarayonda o'z mustaqilligi uchun kurashdi, biroq xalqaro vaziyat va bolsheviklar tazyiqi bunga yo'l qo'ymadi. 
+                </p>
+                
+                <div class="grid grid-cols-2 gap-10 text-left mb-10">
+                    <div>
+                        <h4 class="font-bold border-b border-black mb-2">Aniqlangan Muammo:</h4>
+                        <p class="text-xs italic">Milliy liderlar (Jadidlar)ning xalqaro miqyosda qo'llab-quvvatlanmagani.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold border-b border-black mb-2">Taklif etilgan yechim:</h4>
+                        <p class="text-xs italic">Tarixiy xatoni takrorlamaslik uchun bugungi mustaqillikni g'oyaviy va iqtisodiy mustahkamlash.</p>
+                    </div>
+                </div>
+
+                <div class="pt-6 border-t border-black text-xs space-y-2">
+                    <p><strong>Analitik (Raqamchi):</strong> Mezonlar bo'yicha tahlil yakunlandi.</p>
+                    <p><strong>Tadqiqotchi:</strong> Tarixiy arxivlardan ma'lumotlar olindi.</p>
+                    <p><strong>Taqdimotchi:</strong> Asatov Oybek tomonidan himoya qilishga tayyor.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-20 text-center text-gray-500 pb-10">
+        <div class="section-divider"></div>
+        <p class="font-bold text-gold uppercase tracking-[0.2em]">Asatov Oybek • BSB-3 Loyiha Ishi • 2024</p>
+        <p class="text-xs mt-2 italic">Mazkur loyiha 10-sinf darsliklari va mustaqil tadqiqotlar asosida yaratildi.</p>
+    </footer>
+
+    <!-- Back to top button -->
+    <a href="#home" class="fixed bottom-10 right-10 bg-gold text-black w-12 h-12 flex items-center justify-center rounded-full shadow-2xl hover:scale-110 transition">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+</body>
+</html>
